@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asi-express"
+version = "0.1.2"
+description = "A tiny read-only client for the ASI.EXPRESS search API."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Enterprise.Systems" }]
+keywords = ["asi-express", "mcp", "search", "api", "tools"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://asi.express"
+Documentation = "https://asi.express/developers"
+
+[tool.setuptools]
+py-modules = ["asi_express"]
